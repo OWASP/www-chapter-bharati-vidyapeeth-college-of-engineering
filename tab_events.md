@@ -18,7 +18,7 @@ tags: BVDUCOEP
 
 <p align="center">
   <img 
-    src="https://raw.githubusercontent.com/OWASP/www-chapter-bvducoep/main/assets/images/events/owasp-road-to-cybersecurity.jpg" 
+    src="https://raw.githubusercontent.com/OWASP/www-chapter-bharati-vidyapeeth-college-of-engineering/refs/heads/main/assets/images/1769010528644.jpg" 
     alt="OWASP Student Chapter Inauguration - Road to Cybersecurity"
     width="600"
   >
