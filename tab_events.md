@@ -6,7 +6,7 @@ order: 1
 tags: BVDUCOEP
 ---
 
-## 
+ 
  <h2>OWASP Student Chapter Inauguration & Session on Road to Cybersecurity</h2>
 
 <p>
